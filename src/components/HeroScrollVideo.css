@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap');
+
+.scroll-video-section {
+  position: relative;
+  /* Make the container tall enough to scroll through (e.g., 3 viewport heights) */
+  height: 400vh;
+  background-color: #050505;
+}
+
+.sticky-video-container {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.2) 40%, rgba(0,0,0,0.8) 100%);
+  pointer-events: none;
+}
+
+.video-content-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  max-width: 1280px;
+  margin: 0 auto;
+  pointer-events: none; /* Let clicks pass through except on buttons */
+}
+
+/* Base style for the text layers */
+.text-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 100%;
+  padding: 0 2rem;
+  transition: opacity 0.1s ease-out, transform 0.1s ease-out;
+}
+
+.hero-scroll-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+.text-gold {
+  background: linear-gradient(135deg, var(--gold, #E8A838), #ffe082);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Shop Now Button at the right side */
+.cta-overlay {
+  position: absolute;
+  top: 50%;
+  right: 10%;
+  transform: translateY(-50%);
+  pointer-events: auto; /* Re-enable clicks for the button */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  transition: opacity 0.1s ease-out, transform 0.1s ease-out;
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, var(--gold, #E8A838) 0%, #d48b1c 100%);
+  color: #111 !important;
+  border: none;
+  font-weight: 700;
+  padding: 1.2rem 2.5rem;
+  font-size: 1.2rem;
+  box-shadow: 0 10px 25px rgba(232, 168, 56, 0.4);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.gold-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  transform: skewX(-20deg);
+  animation: shine 3s infinite;
+}
+
+.gold-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(232, 168, 56, 0.6);
+  color: #000 !important;
+}
+
+@keyframes shine {
+  0% { left: -100%; }
+  20% { left: 200%; }
+  100% { left: 200%; }
+}
+
+@media (max-width: 1024px) {
+  .hero-scroll-title {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-scroll-title {
+    font-size: 2.8rem;
+  }
+  .cta-overlay {
+    right: 50%;
+    transform: translate(50%, -50%);
+    align-items: center;
+  }
+}
+
+.bn-font {
+  font-family: 'Hind Siliguri', sans-serif !important;
+}

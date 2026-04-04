@@ -1,0 +1,327 @@
+.product-detail-page {
+  padding: 1.5rem 0 3rem;
+}
+
+.product-detail-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  font-size: 0.85rem;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.breadcrumb a:hover { color: var(--gold); }
+.breadcrumb-sep { color: var(--text-muted); opacity: 0.4; }
+.breadcrumb-current { color: var(--text-primary); }
+
+.product-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.product-image-main {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-detail-image {
+  width: 85%;
+  height: 85%;
+  object-fit: contain;
+  transition: transform 0.4s;
+}
+
+.product-image-main:hover .product-detail-image {
+  transform: scale(1.05);
+}
+
+.product-image-thumbs {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.thumb {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card-bg);
+  border: 2px solid var(--card-border);
+  cursor: pointer;
+  padding: 4px;
+  transition: all 0.2s;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.thumb:hover { border-color: rgba(232, 168, 56, 0.4); }
+.thumb.active { border-color: var(--gold); }
+
+.product-category-badge {
+  display: inline-block;
+  background: rgba(232, 168, 56, 0.1);
+  border: 1px solid rgba(232, 168, 56, 0.2);
+  color: var(--gold);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.product-detail-name {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.product-detail-name-bn {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin: 0.3rem 0 1.5rem;
+}
+
+.product-price-block {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.product-price-main {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.product-price-unit {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.product-description {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0 0 2rem;
+}
+
+.variant-selector, .qty-selector {
+  margin-bottom: 1.5rem;
+}
+
+.variant-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+  color: var(--text-secondary);
+}
+
+.variant-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.variant-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.6rem 1.2rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.variant-option:hover { border-color: rgba(232, 168, 56, 0.4); }
+
+.variant-option.active {
+  background: rgba(232, 168, 56, 0.1);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.variant-price {
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-top: 0.1rem;
+}
+
+.variant-option.active .variant-price { color: var(--gold); opacity: 0.8; }
+
+.qty-controls {
+  display: inline-flex;
+  align-items: center;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.qty-btn {
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qty-btn:hover { background: rgba(255, 255, 255, 0.06); }
+
+.qty-value {
+  width: 48px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1rem;
+  border-left: 1px solid var(--card-border);
+  border-right: 1px solid var(--card-border);
+  padding: 0.4rem 0;
+}
+
+.qty-total {
+  margin-left: 1rem;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.product-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.flex-1 { flex: 1; }
+
+.btn-gold {
+  background: linear-gradient(135deg, #d4a030, #c08820);
+  color: white;
+  border: none;
+  padding: 0.85rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.95rem;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, #e0b040, #d09830);
+  transform: translateY(-1px);
+}
+
+.btn-wishlist-detail {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btn-wishlist-detail:hover {
+  border-color: rgba(212, 70, 56, 0.4);
+  color: var(--chilli);
+}
+
+.btn-wishlist-detail.active {
+  color: var(--chilli);
+  background: rgba(212, 70, 56, 0.1);
+  border-color: rgba(212, 70, 56, 0.3);
+}
+
+.product-extras {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+}
+
+.extra-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.not-found-page {
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.not-found-page h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.5rem;
+}
+
+.not-found-page p {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .product-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .product-detail-name { font-size: 1.8rem; }
+  .product-price-main { font-size: 1.6rem; }
+
+  .product-actions {
+    flex-wrap: wrap;
+  }
+
+  .product-actions .flex-1 {
+    min-width: calc(50% - 0.5rem);
+  }
+}

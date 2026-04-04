@@ -1,0 +1,178 @@
+.shop-page {
+  padding: 2rem 0;
+  min-height: 70vh;
+}
+
+.shop-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.shop-header {
+  margin-bottom: 2rem;
+}
+
+.shop-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.shop-subtitle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0.3rem 0 0;
+}
+
+.shop-controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.shop-search {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.shop-search-input {
+  width: 100%;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 0.75rem 2.5rem 0.75rem 2.8rem;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.shop-search-input:focus {
+  border-color: var(--gold);
+}
+
+.shop-search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-clear {
+  position: absolute;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding: 0.25rem;
+}
+
+.search-clear:hover {
+  color: var(--chilli);
+}
+
+.shop-sort {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  outline: none;
+  cursor: pointer;
+  min-width: 200px;
+  transition: border-color 0.2s;
+}
+
+.shop-sort:focus {
+  border-color: var(--gold);
+}
+
+.shop-sort option {
+  background: var(--bg);
+  color: var(--text-primary);
+}
+
+.shop-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.category-btn {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 30px;
+  padding: 0.5rem 1.2rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.category-btn:hover {
+  border-color: rgba(232, 168, 56, 0.3);
+  color: var(--gold);
+}
+
+.category-btn.active {
+  background: var(--gold);
+  color: var(--bg);
+  border-color: var(--gold);
+  font-weight: 600;
+}
+
+.no-results {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.no-results-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.no-results h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.3rem;
+  margin: 0 0 0.5rem;
+}
+
+.no-results p {
+  color: var(--text-muted);
+  margin: 0 0 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .shop-controls {
+    flex-direction: column;
+  }
+
+  .shop-sort {
+    min-width: auto;
+  }
+
+  .shop-categories {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 0.5rem;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .category-btn {
+    white-space: nowrap;
+  }
+}
